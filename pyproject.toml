@@ -1,9 +1,9 @@
 [project]
 name = "msacon"
 version = "0.1.0"
-description = ""
+description = "MSACon: An autonomous ML lifecycle agent for concrete compressive strength prediction, data drift monitoring, and cost-optimised mix design using Google ADK Workflow."
 authors = [
-    {name = "Your Name", email = "your@email.com"},
+    {name = "zeshan304", email = "zeshan304@users.noreply.github.com"},
 ]
 
 dependencies = [
@@ -16,6 +16,8 @@ dependencies = [
     "pandas>=3.0.3",
     "openpyxl>=3.1.5",
     "scikit-learn>=1.9.0",
+    "scipy>=1.13.0",  # Used for ks_2samp drift detection in app/utils.py
+    "numpy>=1.26.0",  # Used for Monte-Carlo mix optimisation
 ]
 requires-python = ">=3.11,<3.14"
 

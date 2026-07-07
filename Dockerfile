@@ -20,7 +20,10 @@ WORKDIR /code
 
 COPY ./pyproject.toml ./README.md ./uv.lock* ./
 
+# Copy application source, dataset, and documentation
 COPY ./app ./app
+COPY ./data ./data
+COPY ./docs ./docs
 
 RUN uv sync --frozen
 
